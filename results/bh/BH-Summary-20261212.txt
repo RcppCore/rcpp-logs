@@ -1,0 +1,21 @@
+Test of BH 1.93.0.0 had 377 successes, 6 failures, and 0 skipped packages. 
+Ran from 2026-12-12 12:01:48.59 to 2026-12-12 14:01:39.45 for 1.997 hours 
+Average of 18.775 secs relative to 322.185 secs using 18 runners
+
+Failed packages:  emphasis, GeoFIS, measr, phutil, SIMplyBee, TDA 
+
+Skipped packages:   
+
+None still working
+
+None still scheduled
+
+Error summary:
+     package error  note    ok   deadline hasOtherIssues version hasCheckLog hasInstallLog missingPkg badInstall
+      <char> <int> <int> <int>     <char>         <lgcl>  <char>      <lgcl>        <lgcl>     <char>     <lgcl>
+1:  emphasis     1     0    12       <NA>          FALSE   1.1.0        TRUE          TRUE                 FALSE  Fragile upstream: One test fails, also fails on one CRAN machine
+2:    GeoFIS     0     0    13       <NA>          FALSE   1.1.1        TRUE          TRUE                  TRUE  Possible issue, will check
+3:     measr     0     0    11       <NA>          FALSE   2.1.0        TRUE          TRUE  'dcmdata'         NA  Passes once installed
+4:    phutil     0     0    13       <NA>          FALSE   0.0.3        TRUE          TRUE  ‘tdaunif’         NA  Passes once installed
+5: SIMplyBee     9     0     4 2027-01-09          FALSE   0.4.1        TRUE          TRUE                 FALSE  Also fails at CRAN
+6:       TDA     0     2    11       <NA>          FALSE   1.9.4        TRUE          TRUE                  TRUE  Had same transition issues in base years, will check
